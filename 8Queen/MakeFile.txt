@@ -10,4 +10,3 @@ OBJS = Board.o Queen.o main.o
 $(TARGET): $(OBJS)
 	$(CC) -o $@ $^
 
-
