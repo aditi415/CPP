@@ -1,4 +1,5 @@
 #include "TextStatistics.hpp"
+
 #include <fstream>
 #include <iostream>
 #include <sstream>
