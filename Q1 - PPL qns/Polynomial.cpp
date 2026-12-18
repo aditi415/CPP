@@ -1,4 +1,5 @@
 #include "Polynomial.hpp"
+
 #include <iostream>
 #include <cmath>
 
