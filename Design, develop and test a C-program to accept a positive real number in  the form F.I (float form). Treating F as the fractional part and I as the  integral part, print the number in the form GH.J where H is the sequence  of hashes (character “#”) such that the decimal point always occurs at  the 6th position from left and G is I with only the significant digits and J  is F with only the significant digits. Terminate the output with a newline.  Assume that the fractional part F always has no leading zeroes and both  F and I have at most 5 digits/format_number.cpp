@@ -1,5 +1,6 @@
 // format_number.cpp
 #include "format_number.hpp"
+
 #include <sstream>
 #include <iomanip>
 
